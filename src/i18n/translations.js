@@ -235,6 +235,7 @@ export const translations = {
       ],
       "heroExpertiseCta": "Découvrir cette expertise",
       "heroImageCaption": "ECG PLUS · Construction et génie civil",
+      "industryHeroImageCaption": "Manutention d’une structure métallique dans un atelier industriel.",
       "heroSlides": [
             {
                   "title": "Construire les lieux de demain.",
@@ -691,17 +692,17 @@ export const translations = {
         "items": [
           {
             "title": "Qualité et sécurité",
-            "imageAlt": "Bâtiment blanc avec terrasse couverte, escalier extérieur et finitions de façade.",
+            "imageAlt": "Professionnel casqué contrôlant la verticalité d’un mur à l’aide d’un niveau.",
             "text": "Placer la qualité d’exécution et la sécurité des équipes au centre des interventions."
           },
           {
             "title": "Respect de l’environnement",
-            "imageAlt": "Vue aérienne d’une installation de panneaux photovoltaïques.",
+            "imageAlt": "Mains gantées plantant un jeune plant dans la terre.",
             "text": "Prendre en compte l’environnement du chantier et le respect des riverains."
           },
           {
             "title": "Dialogue et suivi",
-            "imageAlt": "Chantier en cours avec poteaux en béton, équipements et intervenants.",
+            "imageAlt": "Deux professionnels casqués échangent sur un chantier, avec des documents de suivi.",
             "text": "Favoriser un suivi transparent avec le client, de l’étude à la livraison."
           }
         ]
@@ -1157,6 +1158,8 @@ export const translations = {
             "Campements et bases-vie pour les projets miniers."
           ],
           "contact": "Préparer votre projet industriel",
+          "imageAlt": "Technicien ganté au travail sur une installation industrielle avec tuyauteries et équipements mécaniques.",
+          "caption": "Intervention sur une installation industrielle.",
           "title": "Solutions multitechniques et industrie"
         },
         "p4": {
@@ -1475,6 +1478,7 @@ export const translations = {
       ],
       "heroExpertiseCta": "Explore this expertise",
       "heroImageCaption": "ECG PLUS · Construction and civil engineering",
+      "industryHeroImageCaption": "Lifting a steel structure inside an industrial workshop.",
       "heroSlides": [
             {
                   "title": "Building the places of tomorrow.",
@@ -1931,17 +1935,17 @@ export const translations = {
         "items": [
           {
             "title": "Quality & safety",
-            "imageAlt": "White building with a covered terrace, outdoor steps and finished façades.",
+            "imageAlt": "A professional wearing a hard hat checking a wall with a spirit level.",
             "text": "Make the quality of the work and the safety of our teams central to our operations."
           },
           {
             "title": "Respect for the environment",
-            "imageAlt": "Aerial view of a photovoltaic panel installation.",
+            "imageAlt": "Gloved hands planting a young seedling in soil.",
             "text": "Consider the environment around each site and the people who live nearby."
           },
           {
             "title": "Communication & follow-up",
-            "imageAlt": "Construction in progress with concrete columns, equipment and workers.",
+            "imageAlt": "Two professionals wearing hard hats discussing work on a construction site, with project documents.",
             "text": "Encourage transparent communication with the client, from initial studies to delivery."
           }
         ]
@@ -2397,6 +2401,8 @@ export const translations = {
             "Camps and site facilities for mining projects."
           ],
           "contact": "Plan your industrial project",
+          "imageAlt": "A technician wearing gloves working on an industrial installation with pipes and mechanical equipment.",
+          "caption": "Work on an industrial installation.",
           "title": "Technical solutions and industry"
         },
         "p4": {

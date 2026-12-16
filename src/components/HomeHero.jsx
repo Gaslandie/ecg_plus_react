@@ -13,10 +13,11 @@ import energy1600 from '../assets/img/presen3-1600.webp';
 const HERO_IMAGE = siteImages.homeHero;
 const slides = [
   { key: 'intro', image: HERO_IMAGE, to: '/expertiseservices' },
-  ...services.map(service => ({ key: service.key, image: service.key === 'p2'
+  ...services.map(service => ({ key: service.key, image: service.heroImage || (service.key === 'p2'
     ? {src:energy1600,srcSet:`${energy640} 640w, ${energy800} 800w, ${energy1280} 1280w, ${energy1600} 1600w`,width:1600,height:1200}
-    : projects.find(project => project.key === ({p1:'kankan',p3:'hangar',p4:'r4'})[service.key]).image,
-    to:servicePath(service), render:service.key === 'p3' || service.key === 'p4' })),
+    : projects.find(project => project.key === ({p1:'kankan',p4:'r4'})[service.key]).image),
+    to:servicePath(service), render:service.isRender === true,
+    captionKey: service.key === 'p3' ? 'referenceUi.industryHeroImageCaption' : undefined })),
 ];
 const subscribeMotion = callback => {
   const query = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -100,7 +101,7 @@ export default function HomeHero() {
           <button type="button" onClick={() => selectSlide((active + 1) % slides.length)} aria-label={t('homePage.hero.next')}><i className="bi bi-arrow-right" aria-hidden="true" /></button>
           {animated && <button type="button" className="ecg-hero__rotation" onClick={() => setRotation(value => !value)} aria-label={t(`homePage.hero.${playing ? 'pause' : 'play'}`)}><span className={playing ? 'ecg-hero__pause-icon' : 'ecg-hero__play-icon'} aria-hidden="true" /></button>}
         </div>
-        <span className="ecg-hero__caption">{slide.render ? t('portfolio.imageKinds.render') : copy.heroImageCaption}</span>
+        <span className="ecg-hero__caption">{slide.captionKey ? t(slide.captionKey) : slide.render ? t('portfolio.imageKinds.render') : copy.heroImageCaption}</span>
       </div>
       <div className="ds-container">
         <div className="ecg-hero__selector" role="group" aria-label={t('homePage.hero.controls')}>

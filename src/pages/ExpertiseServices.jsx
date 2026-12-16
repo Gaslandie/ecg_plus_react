@@ -75,7 +75,8 @@ export default function ExpertiseServices() {
         {services.map((service, index) => {
           const pillar = content.pillars[service.key];
           const project = projects.find(item => item.key === service.projectKey);
-          const visual = project ? (project.card || project.image) : service.image;
+          const referenceVisual = project && !service.illustration;
+          const visual = referenceVisual ? (project.card || project.image) : service.image;
           return (
             <section key={service.id} className={`ecg-section service-domain${index % 2 ? ' is-reversed' : ''}`} aria-labelledby={service.id}>
               <div className="ds-container service-domain__grid">
@@ -93,11 +94,15 @@ export default function ExpertiseServices() {
                   <Link to="/contact" className="ds-btn ds-btn--pill ds-btn--outline-ink">
                     {pillar.contact}<i className="bi bi-arrow-right" aria-hidden="true" />
                   </Link>
+                  {service.illustration && project && <p className="mt-4 mb-0">
+                    <span className="service-domain__caption-label d-block mb-1">{content.reference}</span>
+                    <Link to={projectPath(project)} className="ecg-link"><span>{t(`realisationsPage.projects.cards.${project.key}.title`)}</span><i className="bi bi-arrow-up-right" aria-hidden="true" /></Link>
+                  </p>}
                 </div>
                 <div data-reveal>
                   <Photo className="service-domain__visual" image={visual}
-                    alt={project ? t(project.card ? `realisationsPage.projects.cards.${project.key}.title` : `portfolio.details.${project.key}.imageAlt`) : pillar.imageAlt}
-                    caption={project ? <><span className="service-domain__caption-label">{content.reference}</span><Link to={projectPath(project)} className="ecg-link"><span>{t(`realisationsPage.projects.cards.${project.key}.title`)}</span><i className="bi bi-arrow-up-right" aria-hidden="true" /></Link></> : pillar.caption} />
+                    alt={referenceVisual ? t(project.card ? `realisationsPage.projects.cards.${project.key}.title` : `portfolio.details.${project.key}.imageAlt`) : pillar.imageAlt}
+                    caption={referenceVisual ? <><span className="service-domain__caption-label">{content.reference}</span><Link to={projectPath(project)} className="ecg-link"><span>{t(`realisationsPage.projects.cards.${project.key}.title`)}</span><i className="bi bi-arrow-up-right" aria-hidden="true" /></Link></> : pillar.caption} />
                 </div>
               </div>
             </section>

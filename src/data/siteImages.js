@@ -7,7 +7,14 @@ const portfolioImage = (id) => {
   return { src, srcSet, width, height };
 };
 
-// Des vues distinctes pour les rôles éditoriaux, issues du lot fourni par le client.
+const illustration = (name, originalWidth, originalHeight, width = 1280) => ({
+  src: `/images/illustrations/${name}-${width}.webp`,
+  srcSet: `/images/illustrations/${name}-640.webp 640w, /images/illustrations/${name}-${width}.webp ${width}w`,
+  width,
+  height: Math.round(width * originalHeight / originalWidth),
+});
+
+// Photographies client et illustrations des métiers. Sources : docs/illustrations-editoriales.md.
 export const siteImages = {
   homeHero: portfolioImage('image-070'),
   homeCompany: portfolioImage('image-069'),
@@ -16,7 +23,9 @@ export const siteImages = {
   expertiseHero: portfolioImage('image-081'),
   contact: portfolioImage('image-006'),
   cta: portfolioImage('image-076'),
-  quality: portfolioImage('image-040'),
-  environment: portfolioImage('image-005'),
-  followup: portfolioImage('image-078'),
+  quality: illustration('controle-chantier', 5990, 3999),
+  environment: illustration('environnement-vegetation', 5472, 3648),
+  followup: illustration('dialogue-projet', 7927, 5285),
+  industry: illustration('industrie-maintenance', 3000, 2000),
+  industryHero: illustration('structures-metalliques', 6240, 4160, 1600),
 };
