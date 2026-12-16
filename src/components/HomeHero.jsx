@@ -4,17 +4,15 @@ import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nContext.jsx';
 import { services, servicePath } from '../data/services';
 import { projects } from '../data/projects';
-import bg768 from '../assets/img/bgAccueil-768-light.webp';
-import bg1280 from '../assets/img/bgAccueil-1280-light.webp';
-import bg1920 from '../assets/img/bgAccueil-1920-light.webp';
+import { siteImages } from '../data/siteImages.js';
 import energy640 from '../assets/img/presen3-640.webp';
 import energy800 from '../assets/img/presen3-800.webp';
 import energy1280 from '../assets/img/presen3-1280.webp';
 import energy1600 from '../assets/img/presen3-1600.webp';
 
-const HERO_SRCSET = `${bg768} 768w, ${bg1280} 1280w, ${bg1920} 1920w`;
+const HERO_IMAGE = siteImages.homeHero;
 const slides = [
-  { key: 'intro', image: { src: bg1920, srcSet: HERO_SRCSET, width: 1920, height: 1280 }, to: '/expertiseservices' },
+  { key: 'intro', image: HERO_IMAGE, to: '/expertiseservices' },
   ...services.map(service => ({ key: service.key, image: service.key === 'p2'
     ? {src:energy1600,srcSet:`${energy640} 640w, ${energy800} 800w, ${energy1280} 1280w, ${energy1600} 1600w`,width:1600,height:1200}
     : projects.find(project => project.key === ({p1:'kankan',p3:'hangar',p4:'r4'})[service.key]).image,
@@ -42,7 +40,7 @@ export default function HomeHero() {
   const copy = t('referenceUi');
   const title = active === 0 ? copy.heroTitle : copy.heroSlides[active - 1].title;
   const subtitle = active === 0 ? copy.heroSubtitle : copy.heroSlides[active - 1].subtitle;
-  preload(bg1920, { as: 'image', fetchPriority: 'high', imageSrcSet: HERO_SRCSET, imageSizes: '100vw' });
+  preload(HERO_IMAGE.src, { as: 'image', fetchPriority: 'high', imageSrcSet: HERO_IMAGE.srcSet, imageSizes: '100vw' });
   useEffect(() => {
     if (!playing || hovered) return undefined;
     let visible = true;

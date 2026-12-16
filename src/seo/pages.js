@@ -1,7 +1,6 @@
 import { projects, projectPath } from '../data/projects.js';
 import { translations } from '../i18n/translations.js';
 import { languageFromPath, languagePath, withoutLanguage } from '../i18n/paths.js';
-import shareImage from '../assets/img/share-default.jpg';
 import shareKankan from '../assets/img/share-kankan.jpg';
 import shareDubreka from '../assets/img/share-dubreka.jpg';
 import shareAnsoumania from '../assets/img/share-ansoumania.jpg';
@@ -32,7 +31,7 @@ export function getPageSeo(pathname, lang = languageFromPath(pathname)) {
   const indexable = publicPaths.includes(localized);
   const canonical = indexable ? absolute(localized) : null;
   const alternates = indexable ? ['fr', 'en'].map(language => ({ language, href: absolute(languagePath(pathname, language)) })) : [];
-  const image = absolute(projectShareImages[project?.key] || shareImage);
+  const image = absolute(projectShareImages[project?.key] || shareKankan);
   const organization = {
     '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'ECG PLUS SARL', url: SITE_URL,
     logo: absolute(logo), email: 'contact@ecgplusgn.com', telephone: '+224623417510',

@@ -6,8 +6,7 @@ import ExpertiseShowcase from '../components/ExpertiseShowcase.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Photo from '../components/Photo.jsx';
 import { MaquetteRealisation } from '../components/PortfolioGallery.jsx';
-import company480 from '../assets/img/batiment-480.webp';
-import company800 from '../assets/img/batiment-800.webp';
+import { siteImages } from '../data/siteImages.js';
 import field480 from '../assets/img/histoire-480.webp';
 import field768 from '../assets/img/histoire-768.webp';
 import logo from '../assets/img/logo-160.webp';
@@ -42,7 +41,7 @@ export default function Home() {
             <Link to="/presentation" className="ecg-link"><span>{t('homePage.company.cta')}</span><i className="bi bi-arrow-right" aria-hidden="true" /></Link>
           </div>
           <div className="ecg-home-company__visual" data-reveal>
-            <Photo image={{src:company800,srcSet:`${company480} 480w, ${company800} 800w`,width:800,height:600}}
+            <Photo image={siteImages.homeCompany}
               alt={copy.companyImageAlt} caption={copy.companyCaption} zoom={false} />
             <div className="ecg-home-company__brand" aria-hidden="true"><img src={logo} width="160" height="141" alt="" loading="lazy" /></div>
           </div>

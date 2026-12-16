@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nContext.jsx';
-import study from '../assets/img/etudes-800.webp';
+import { siteImages } from '../data/siteImages.js';
 
 export default function CtaBand({ eyebrow, title, text, primary, secondary, details = false, id = 'cta-title' }) {
   const { t } = useI18n();
@@ -8,7 +8,7 @@ export default function CtaBand({ eyebrow, title, text, primary, secondary, deta
     <section className="ecg-cta" aria-labelledby={id}>
       <div className="ds-container">
         <div className="ecg-cta__inner">
-          <div className="ecg-cta__photo"><img src={study} width="800" height="534" alt={t('referenceUi.contactImageAlt')} loading="lazy" decoding="async" /></div>
+          <div className="ecg-cta__photo"><img {...siteImages.cta} sizes="(max-width: 767px) 100vw, 40vw" alt={t('referenceUi.ctaImageAlt')} loading="lazy" decoding="async" /></div>
           <div className="ecg-cta__body" data-reveal>
             {eyebrow && <p className="ecg-eyebrow ecg-eyebrow--light">{eyebrow}</p>}
             <h2 id={id} className="ecg-cta__title">{title}</h2>

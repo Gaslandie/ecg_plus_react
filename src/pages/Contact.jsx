@@ -5,7 +5,7 @@ import { useI18n } from '../i18n/I18nContext.jsx';
 import { useClientReady } from '../hooks/useClientReady.js';
 import Photo from '../components/Photo.jsx';
 import { services } from '../data/services';
-import study from '../assets/img/etudes-800.webp';
+import { siteImages } from '../data/siteImages.js';
 import PageHeader from '../components/PageHeader.jsx';
 import SectionHead from '../components/SectionHead.jsx';
 import '../styles/contact.css';
@@ -281,7 +281,7 @@ const Contact = () => {
         eyebrow={copy.hero.eyebrow}
         title={copy.hero.title}
         lead={copy.hero.subtitle}
-        media={<Photo image={{src:study,width:800,height:534}} alt={t('referenceUi.contactImageAlt')} caption={t('referenceUi.contactImageCaption')} priority zoom={false} />}
+        media={<Photo image={siteImages.contact} alt={t('referenceUi.contactImageAlt')} caption={t('referenceUi.contactImageCaption')} priority zoom={false} />}
         actions={<p className="contact-call">{copy.hero.call} <a href="tel:+224623417510">+224 623 41 75 10</a></p>}
       />
 

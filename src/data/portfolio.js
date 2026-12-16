@@ -606,7 +606,7 @@ export const portfolioProjects = [
         "srcSet": "/images/portfolio/batiment-cour-035-640.webp 640w, /images/portfolio/batiment-cour-035.webp 1536w",
         "width": 1536,
         "height": 864,
-        "kind": "realisation"
+        "kind": "maquette"
       },
       {
         "id": "image-036",
@@ -615,7 +615,7 @@ export const portfolioProjects = [
         "srcSet": "/images/portfolio/batiment-cour-036-640.webp 640w, /images/portfolio/batiment-cour-036.webp 1536w",
         "width": 1536,
         "height": 864,
-        "kind": "realisation"
+        "kind": "maquette"
       }
     ]
   },

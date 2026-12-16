@@ -192,8 +192,8 @@ export const translations = {
         "image-019": "Maquette — Maison à étages et toit-terrasse : vue 2.",
         "image-023": "Maquette — Maison à étages et toit-terrasse : vue 3.",
         "image-024": "Maquette — Bâtiment avec cour aménagée : vue 1.",
-        "image-035": "Réalisation — Bâtiment avec cour aménagée : vue 2.",
-        "image-036": "Réalisation — Bâtiment avec cour aménagée : vue 3.",
+        "image-035": "Maquette — Bâtiment rose avec cour aménagée et places de stationnement : vue aérienne rapprochée.",
+        "image-036": "Maquette — Bâtiment rose avec cour aménagée et places de stationnement : vue aérienne d’ensemble.",
         "image-045": "Maquette — Immeuble à façade géométrique : vue 1.",
         "image-027": "Maquette — Immeuble à façade géométrique : vue 2.",
         "image-029": "Maquette — Ensemble de pavillons : vue 1.",
@@ -271,13 +271,14 @@ export const translations = {
       "companyTitle": "Une équipe pour construire durablement.",
       "companyText": "Depuis Manéah, ECG PLUS SARL accompagne les maîtres d’ouvrage publics et privés dans leurs projets de construction et de génie civil. Ingénieurs, techniciens et équipes de chantier réunissent leurs compétences, de l’étude à la réalisation.",
       "companyCaption": "Des compétences réunies, au plus près du terrain.",
-      "companyImageAlt": "Cinq professionnels casqués autour des armatures métalliques des fondations d’un bâtiment.",
+      "companyImageAlt": "Coffrages, armatures et intervenants sur un chantier de fondations.",
       "expertiseTitle": "Quatre expertises. Une même exigence.",
       "methodCaption": "Préparer, coordonner et construire ensemble.",
       "contactEyebrow": "Construisons la suite",
       "contactTitle": "Faisons avancer votre projet.",
-      "contactImageAlt": "Étude des plans d’un projet de construction",
-      "contactImageCaption": "De l’étude à la réalisation.",
+      "contactImageAlt": "Maquette d’implantation d’un bâtiment sur une parcelle, avec cour et stationnement.",
+      "contactImageCaption": "Maquette d’implantation du projet.",
+      "ctaImageAlt": "Terrasse couverte avec colonnes, sol carrelé et vue sur le jardin.",
       "contactService": "Expertise concernée",
       "chooseService": "Choisir une expertise",
       "contactFormEyebrow": "Écrivez-nous",
@@ -336,7 +337,7 @@ export const translations = {
         "description": "Le lien utilisé ne correspond à aucune page du site. Retrouvez nos expertises et nos réalisations depuis l’accueil.",
         "back": "Retour à l’accueil"
       },
-      "imageAlt": "Chantier de construction présenté par ECG PLUS"
+      "imageAlt": "Intérieur de la bibliothèque municipale de Kankan, une référence ECG PLUS."
     },
     common: {
       brand: "ECG PLUS",
@@ -690,17 +691,17 @@ export const translations = {
         "items": [
           {
             "title": "Qualité et sécurité",
-            "imageAlt": "Deux professionnels portant des casques, des gants et des gilets de sécurité dans un atelier.",
+            "imageAlt": "Bâtiment blanc avec terrasse couverte, escalier extérieur et finitions de façade.",
             "text": "Placer la qualité d’exécution et la sécurité des équipes au centre des interventions."
           },
           {
             "title": "Respect de l’environnement",
-            "imageAlt": "Installation industrielle et grue à proximité d’une zone boisée.",
+            "imageAlt": "Vue aérienne d’une installation de panneaux photovoltaïques.",
             "text": "Prendre en compte l’environnement du chantier et le respect des riverains."
           },
           {
             "title": "Dialogue et suivi",
-            "imageAlt": "Deux professionnels casqués examinent ensemble un document sur un chantier.",
+            "imageAlt": "Chantier en cours avec poteaux en béton, équipements et intervenants.",
             "text": "Favoriser un suivi transparent avec le client, de l’étude à la livraison."
           }
         ]
@@ -1109,7 +1110,7 @@ export const translations = {
         "subtitle": "Construction, énergie, industrie et études : quatre domaines pour accompagner vos projets en Guinée.",
         "contact": "Parlons de votre projet",
         "explore": "Explorer les expertises",
-        "imageAlt": "Intervenants sur un chantier de fondations et de ferraillage."
+        "imageAlt": "Fondations et poteaux d’un bâtiment en cours de construction."
       },
       "navigation": {
         "label": "Accès aux domaines d’expertise",
@@ -1431,8 +1432,8 @@ export const translations = {
         "image-019": "Visualisation — Multi-storey house with a roof terrace: view 2.",
         "image-023": "Visualisation — Multi-storey house with a roof terrace: view 3.",
         "image-024": "Visualisation — Building with a landscaped yard: view 1.",
-        "image-035": "Built work — Building with a landscaped yard: view 2.",
-        "image-036": "Built work — Building with a landscaped yard: view 3.",
+        "image-035": "Visualisation — Pink building with a landscaped yard and parking spaces: close aerial view.",
+        "image-036": "Visualisation — Pink building with a landscaped yard and parking spaces: wide aerial view.",
         "image-045": "Visualisation — Building with a geometric façade: view 1.",
         "image-027": "Visualisation — Building with a geometric façade: view 2.",
         "image-029": "Visualisation — Pavilion complex: view 1.",
@@ -1510,13 +1511,14 @@ export const translations = {
       "companyTitle": "A team building for the long term.",
       "companyText": "Based in Manéah, ECG PLUS SARL supports public and private clients with their construction and civil engineering projects. Engineers, technicians and site teams combine their skills, from initial studies to delivery.",
       "companyCaption": "Bringing skills together, close to the field.",
-      "companyImageAlt": "Five professionals wearing hard hats around the steel reinforcement of a building’s foundations.",
+      "companyImageAlt": "Formwork, reinforcement and workers on a foundation construction site.",
       "expertiseTitle": "Four areas of expertise. One shared commitment.",
       "methodCaption": "Planning, coordinating and building together.",
       "contactEyebrow": "Building what comes next",
       "contactTitle": "Let’s move your project forward.",
-      "contactImageAlt": "Reviewing plans for a construction project",
-      "contactImageCaption": "From design to delivery.",
+      "contactImageAlt": "Site layout visualisation of a building, with a courtyard and parking spaces.",
+      "contactImageCaption": "Project site layout visualisation.",
+      "ctaImageAlt": "Covered terrace with columns, a tiled floor and a view of the garden.",
       "contactService": "Area of expertise",
       "chooseService": "Choose an expertise",
       "contactFormEyebrow": "Write to us",
@@ -1575,7 +1577,7 @@ export const translations = {
         "description": "This link does not match a page on our website. Visit our home page to explore our expertise and projects.",
         "back": "Back to home"
       },
-      "imageAlt": "Construction site presented by ECG PLUS"
+      "imageAlt": "Interior of Kankan municipal library, an ECG PLUS project."
     },
     common: {
       brand: "ECG PLUS",
@@ -1929,17 +1931,17 @@ export const translations = {
         "items": [
           {
             "title": "Quality & safety",
-            "imageAlt": "Two professionals wearing hard hats, gloves and safety vests in a workshop.",
+            "imageAlt": "White building with a covered terrace, outdoor steps and finished façades.",
             "text": "Make the quality of the work and the safety of our teams central to our operations."
           },
           {
             "title": "Respect for the environment",
-            "imageAlt": "An industrial installation and a crane near a wooded area.",
+            "imageAlt": "Aerial view of a photovoltaic panel installation.",
             "text": "Consider the environment around each site and the people who live nearby."
           },
           {
             "title": "Communication & follow-up",
-            "imageAlt": "Two professionals wearing hard hats review a document together on a construction site.",
+            "imageAlt": "Construction in progress with concrete columns, equipment and workers.",
             "text": "Encourage transparent communication with the client, from initial studies to delivery."
           }
         ]
@@ -2348,7 +2350,7 @@ export const translations = {
         "subtitle": "Construction, energy, industry and engineering: four areas of expertise for your projects in Guinea.",
         "contact": "Let’s discuss your project",
         "explore": "Explore our expertise",
-        "imageAlt": "Workers on a foundation and reinforcement construction site."
+        "imageAlt": "Foundations and columns of a building under construction."
       },
       "navigation": {
         "label": "Go to an area of expertise",

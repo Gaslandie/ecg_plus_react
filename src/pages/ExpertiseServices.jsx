@@ -7,8 +7,7 @@ import Photo from '../components/Photo.jsx';
 import PageHeader from '../components/PageHeader.jsx';
 import SectionHead from '../components/SectionHead.jsx';
 import CtaBand from '../components/CtaBand.jsx';
-import band768 from '../assets/img/chantier-ferraillage-768.webp';
-import band1280 from '../assets/img/chantier-ferraillage-1280.webp';
+import { siteImages } from '../data/siteImages.js';
 import '../styles/expertise.css';
 
 const revealService = (id) => {
@@ -54,7 +53,7 @@ export default function ExpertiseServices() {
           </div>
         )}
         media={(
-          <Photo image={{src:band1280,srcSet:`${band768} 768w, ${band1280} 1280w`,width:1280,height:720}}
+          <Photo image={siteImages.expertiseHero}
             alt={content.hero.imageAlt} priority zoom={false} />
         )}
       />
