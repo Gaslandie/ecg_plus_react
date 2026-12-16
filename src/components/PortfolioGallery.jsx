@@ -7,6 +7,14 @@ import '../styles/project-gallery.css';
 const CATEGORY_ORDER = ['batiments', 'maisons', 'interieurs', 'energie', 'chantiers'];
 const imageProps = image => ({ src: image.src, srcSet: image.srcSet, width: image.width, height: image.height });
 
+function ExpandArrow() {
+  return <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+    strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"
+    style={{ color: '#0f3d3e' }}>
+    <path d="M6 18 18 6M6 6h12v12" />
+  </svg>;
+}
+
 function GalleryDialog({ project, startIndex, trigger, onClose }) {
   const { t } = useI18n();
   const dialogRef = useRef(null);
@@ -140,7 +148,7 @@ export function MaquetteRealisation({ projects, compact = false, id = 'maquettes
                       aria-label={`${t('gallery.enlarge')} : ${t(`gallery.images.${image.id}`)}`}>
                       <img {...imageProps(image)} sizes="(max-width: 600px) calc(100vw - 40px), (max-width: 991px) 46vw, 42vw"
                         alt={t(`gallery.images.${image.id}`)} loading="lazy" decoding="async" />
-                      <span className="portfolio-comparison__enlarge" aria-hidden="true">↗</span>
+                      <span className="portfolio-comparison__enlarge" aria-hidden="true"><ExpandArrow /></span>
                     </a>
                     <figcaption><span>{t(`gallery.kinds.${kind}`)}</span>{image.kind === 'chantier' && <span>{t('gallery.inProgress')}</span>}</figcaption>
                   </figure>;
@@ -186,7 +194,7 @@ export default function PortfolioGallery({ projects, id = 'galerie', projectOnly
               aria-label={`${t('gallery.enlarge')} : ${t(`gallery.images.${image.id}`)}`}>
               <img {...imageProps(image)} sizes="(max-width: 575px) calc(100vw - 40px), (max-width: 991px) 45vw, 30vw"
                 alt={t(`gallery.images.${image.id}`)} loading="lazy" decoding="async" />
-              <span className="portfolio-comparison__enlarge" aria-hidden="true">↗</span>
+              <span className="portfolio-comparison__enlarge" aria-hidden="true"><ExpandArrow /></span>
             </a>
             <figcaption><strong>{t(`gallery.kinds.${image.kind}`)}</strong><span>{t(`gallery.images.${image.id}`)}</span></figcaption>
           </figure>))}
@@ -206,7 +214,7 @@ export default function PortfolioGallery({ projects, id = 'galerie', projectOnly
                     <p className="portfolio-gallery-card__kind">{kinds.map(kind => t(`gallery.kinds.${kind}`)).join(' · ')}</p>
                     <h3>{t(`gallery.projects.${project.id}.title`)}</h3>
                     <p className="portfolio-gallery-card__description">{t(`gallery.projects.${project.id}.description`)}</p>
-                    <span className="portfolio-gallery-card__cta">{t('gallery.viewGallery')}<span aria-hidden="true">↗</span></span>
+                    <span className="portfolio-gallery-card__cta">{t('gallery.viewGallery')}<span aria-hidden="true"><ExpandArrow /></span></span>
                   </div>
                 </a>
               </article>
