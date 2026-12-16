@@ -15,6 +15,7 @@
 .service-domain__visual > img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; background: var(--ds-paper-2); border-radius: 7px; }
 .service-domain__visual figcaption { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 24px; padding-top: 14px; }
 .service-domain__caption-label { font-size: var(--ds-fs-small); color: var(--ds-muted); }
+.service-domain__reference { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin: var(--ds-space-5) 0 0; }
 @media (max-width: 900px) {
   .service-domain__grid { grid-template-columns: minmax(0, 1fr); gap: var(--ds-space-5); }
   .service-domain.is-reversed .service-domain__body { order: 0; }

@@ -94,8 +94,8 @@ export default function ExpertiseServices() {
                   <Link to="/contact" className="ds-btn ds-btn--pill ds-btn--outline-ink">
                     {pillar.contact}<i className="bi bi-arrow-right" aria-hidden="true" />
                   </Link>
-                  {service.illustration && project && <p className="mt-4 mb-0">
-                    <span className="service-domain__caption-label d-block mb-1">{content.reference}</span>
+                  {service.illustration && project && <p className="service-domain__reference">
+                    <span className="service-domain__caption-label">{content.reference}</span>
                     <Link to={projectPath(project)} className="ecg-link"><span>{t(`realisationsPage.projects.cards.${project.key}.title`)}</span><i className="bi bi-arrow-up-right" aria-hidden="true" /></Link>
                   </p>}
                 </div>
