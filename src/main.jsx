@@ -13,6 +13,7 @@ import './styles/home.css';
 import './styles/presentation.css';
 import './styles/expertise.css';
 import './styles/portfolio.css';
+import './styles/project-gallery.css';
 import './styles/contact.css';
 import './styles/confirmation.css';
 import './index.css';

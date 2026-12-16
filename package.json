@@ -8,7 +8,9 @@
     "build": "node scripts/build.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
-    "check:build": "node scripts/check-build.mjs"
+    "check:build": "node scripts/check-build.mjs",
+    "predev": "node scripts/portfolio-assets.mjs",
+    "prebuild": "node scripts/portfolio-assets.mjs"
   },
   "dependencies": {
     "@hcaptcha/react-hcaptcha": "^2.2.0",

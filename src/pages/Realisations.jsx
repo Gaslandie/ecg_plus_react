@@ -5,6 +5,8 @@ import ProjectCard from '../components/ProjectCard';
 import Photo from '../components/Photo.jsx';
 import PageHeader from '../components/PageHeader.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import PortfolioGallery, { MaquetteRealisation } from '../components/PortfolioGallery.jsx';
+import { portfolioProjects } from '../data/portfolio.js';
 import '../styles/portfolio.css';
 
 export default function Realisations() {
@@ -24,6 +26,9 @@ export default function Realisations() {
           </Link>
         )}
       />
+
+      <MaquetteRealisation projects={portfolioProjects} />
+      <PortfolioGallery projects={portfolioProjects} />
 
       <section className="ecg-section portfolio-catalogue" aria-labelledby="portfolio-list-title">
         <div className="ds-container">

@@ -5,6 +5,7 @@ import ProjectCard from '../components/ProjectCard.jsx';
 import ExpertiseShowcase from '../components/ExpertiseShowcase.jsx';
 import CtaBand from '../components/CtaBand.jsx';
 import Photo from '../components/Photo.jsx';
+import { MaquetteRealisation } from '../components/PortfolioGallery.jsx';
 import company480 from '../assets/img/batiment-480.webp';
 import company800 from '../assets/img/batiment-800.webp';
 import field480 from '../assets/img/histoire-480.webp';
@@ -12,6 +13,7 @@ import field768 from '../assets/img/histoire-768.webp';
 import logo from '../assets/img/logo-160.webp';
 import { useI18n } from '../i18n/I18nContext.jsx';
 import { projects } from '../data/projects';
+import { portfolioProjects } from '../data/portfolio.js';
 import '../styles/home.css';
 
 const PROJECTS = ['kankan', 'dubreka', 'ansoumania'].map(key => projects.find(project => project.key === key));
@@ -67,6 +69,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+      <MaquetteRealisation projects={portfolioProjects} compact id="home-maquettes-realisations" />
       <section id="realisations" className="ecg-section ecg-section--paper ecg-home-projects" aria-labelledby="home-projects-title">
         <div className="ds-container">
           <div data-reveal><SectionHead eyebrow={t('homePage.projects.eyebrow')} title={t('homePage.projects.title')} titleId="home-projects-title" lead={t('homePage.projects.intro')}

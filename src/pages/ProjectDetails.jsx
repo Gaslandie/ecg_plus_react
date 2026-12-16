@@ -6,6 +6,8 @@ import Photo from '../components/Photo.jsx';
 import PageHeader from '../components/PageHeader.jsx';
 import SectionHead from '../components/SectionHead.jsx';
 import CtaBand from '../components/CtaBand.jsx';
+import PortfolioGallery from '../components/PortfolioGallery.jsx';
+import { portfolioProjects } from '../data/portfolio.js';
 import '../styles/portfolio.css';
 
 export default function ProjectDetails() {
@@ -79,6 +81,8 @@ export default function ProjectDetails() {
           </aside>
         </div>
       </section>
+
+      <PortfolioGallery projects={portfolioProjects.filter(item => item.existingProjectKey === project.key)} projectOnly id="project-photos" />
 
       <section className="ecg-section ecg-section--paper project-related" aria-labelledby="related-projects-title">
         <div className="ds-container">

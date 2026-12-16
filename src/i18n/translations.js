@@ -1,5 +1,226 @@
 export const translations = {
   fr: {
+    // BEGIN portfolio gallery texts
+    gallery: {
+      "eyebrow": "Nos projets en images",
+      "title": "Explorer nos galeries.",
+      "lead": "Bâtiments, maisons, aménagements et installations techniques : parcourez les images par domaine.",
+      "projectTitle": "Le projet en images.",
+      "comparisonEyebrow": "De la conception au terrain",
+      "comparisonTitle": "Maquette et réalisation.",
+      "comparisonLead": "La vision architecturale, puis sa mise en œuvre : deux regards sur un même projet.",
+      "inProgress": "En cours de réalisation",
+      "categories": {
+        "all": "Tout",
+        "batiments": "Bâtiments",
+        "maisons": "Maisons",
+        "interieurs": "Intérieurs",
+        "energie": "Énergie",
+        "chantiers": "Chantiers"
+      },
+      "kinds": {
+        "maquette": "Maquette",
+        "realisation": "Réalisation",
+        "chantier": "Chantier"
+      },
+      "seeAll": "Toutes les galeries",
+      "viewGallery": "Voir la galerie",
+      "filterLabel": "Choisir un domaine",
+      "gallery": "galerie",
+      "galleries": "galeries",
+      "image": "image",
+      "imagesLabel": "images",
+      "enlarge": "Agrandir l’image",
+      "close": "Fermer la galerie",
+      "previous": "Image précédente",
+      "next": "Image suivante",
+      "chooseImage": "Choisir une image dans la galerie",
+      "projects": {
+        "ensemble-cour": {
+          "title": "Bâtiments autour d’une cour",
+          "description": "Des premières perspectives aux façades réalisées : un ensemble en L organisé autour d’une cour, avec ses accès et ses circulations."
+        },
+        "maison-facade-grise": {
+          "title": "Maison à façade grise",
+          "description": "La maquette et les vues du bâtiment montrent le porche, les ouvertures et les volumes de cette maison de plain-pied."
+        },
+        "immeuble-balcons-arrondis": {
+          "title": "Immeuble aux balcons arrondis",
+          "description": "De nouvelles vues de la façade, des colonnes et des balcons arrondis de cet immeuble."
+        },
+        "installations-solaires": {
+          "title": "Installations solaires",
+          "description": "Panneaux photovoltaïques en toiture et équipements électriques : une sélection de vues des installations."
+        },
+        "amenagements-interieurs": {
+          "title": "Aménagements intérieurs",
+          "description": "Salon, cuisine et salle d’eau : des espaces aménagés et leurs détails de finition."
+        },
+        "etudes-interieures": {
+          "title": "Études d’aménagement intérieur",
+          "description": "Des visualisations de pièces de vie pour explorer l’agencement, les matériaux et la lumière."
+        },
+        "immeuble-facades-bleues": {
+          "title": "Immeuble aux façades bleues",
+          "description": "Plusieurs perspectives d’un ensemble à étages, rythmé par ses façades blanches et bleues et son volume central vitré."
+        },
+        "villa-colonnes": {
+          "title": "Villa à entrée à colonnes",
+          "description": "Vues de façade et vue aérienne d’une villa avec porche à colonnes et toiture à plusieurs pans."
+        },
+        "immeuble-vegetalise": {
+          "title": "Immeuble à balcons végétalisés",
+          "description": "Deux perspectives d’un immeuble d’angle aux balcons arrondis, avec des jardinières intégrées aux façades."
+        },
+        "maison-chantier": {
+          "title": "Maison à étage en chantier",
+          "description": "Vues de la façade et de la toiture au cours des travaux, depuis le sol et depuis les airs."
+        },
+        "maisons-contemporaines": {
+          "title": "Maisons contemporaines",
+          "description": "Une sélection de perspectives architecturales autour des volumes de plain-pied, des porches et des habillages de façade."
+        },
+        "villa-terrasse": {
+          "title": "Villa avec terrasse",
+          "description": "Trois angles de vue sur une villa de plain-pied, sa grande entrée et sa terrasse couverte."
+        },
+        "immeuble-balcons-garages": {
+          "title": "Immeuble à balcons et garages",
+          "description": "Une façade rythmée par les balcons, les ouvertures et les accès au rez-de-chaussée."
+        },
+        "maison-toit-terrasse": {
+          "title": "Maison à étages et toit-terrasse",
+          "description": "Vues de face et perspectives latérales d’une maison à balcons, terrasse haute et cour clôturée."
+        },
+        "batiment-cour": {
+          "title": "Bâtiment avec cour aménagée",
+          "description": "Le bâtiment et son implantation en images : stationnement, accès et espaces extérieurs."
+        },
+        "facade-geometrique": {
+          "title": "Immeuble à façade géométrique",
+          "description": "Une étude de façade à motifs géométriques, accompagnée de vues sur les volumes et les accès."
+        },
+        "ensemble-pavillons": {
+          "title": "Ensemble de pavillons",
+          "description": "Des volumes de plain-pied réunis autour d’un espace extérieur, avec des parements de façade et des accès couverts."
+        },
+        "maisons-porche": {
+          "title": "Maisons à porche couvert",
+          "description": "Des variantes de toiture et de façade autour d’un porche couvert, présentées en perspectives et en vue aérienne."
+        },
+        "maison-double-porche": {
+          "title": "Maison à double porche",
+          "description": "Deux vues d’une maison et de son porche à deux ouvertures, au stade des finitions extérieures."
+        },
+        "espaces-couverts": {
+          "title": "Terrasses et espaces couverts",
+          "description": "Des vues de terrasses et de passages couverts, avec leurs sols, ouvertures et finitions."
+        },
+        "maison-urbaine": {
+          "title": "Maison urbaine à étages",
+          "description": "Une perspective de maison compacte à étages, avec une façade travaillée par les retraits et les encadrements."
+        },
+        "maison-escalier-exterieur": {
+          "title": "Maison avec escalier extérieur",
+          "description": "Une proposition architecturale associant un volume haut, une terrasse couverte et un escalier extérieur."
+        },
+        "facades-ajourees": {
+          "title": "Bâtiment aux façades ajourées",
+          "description": "Deux perspectives pour découvrir les façades ajourées, les entrées et le jeu des toitures."
+        },
+        "implantation-parcelle": {
+          "title": "Étude d’implantation",
+          "description": "Une vue d’ensemble du plan d’aménagement, des circulations et des espaces de stationnement."
+        },
+        "etapes-chantier": {
+          "title": "Sur les chantiers",
+          "description": "Fondations, poteaux, élévation et finitions : une sélection de vues de différentes étapes de construction."
+        }
+      },
+      "images": {
+        "image-049": "Maquette — Bâtiments autour d’une cour : vue générale du bâtiment en L depuis la route.",
+        "image-050": "Maquette — Bâtiments autour d’une cour : perspective latérale et escalier extérieur.",
+        "image-055": "Maquette — Bâtiments autour d’une cour : façade longitudinale et alignement des fenêtres.",
+        "image-063": "Maquette — Bâtiments autour d’une cour : perspective de la cour intérieure et des coursives.",
+        "image-065": "Maquette — Bâtiments autour d’une cour : passage couvert et façade depuis la cour.",
+        "image-089": "Réalisation — Bâtiments autour d’une cour : vue générale de l’ensemble depuis la route.",
+        "image-090": "Réalisation — Bâtiments autour d’une cour : cour intérieure et galeries couvertes.",
+        "image-087": "Réalisation — Bâtiments autour d’une cour : façade et trottoir aménagé.",
+        "image-077": "Réalisation — Bâtiments autour d’une cour : façade orange et crème au bord de la route.",
+        "image-080": "Réalisation — Bâtiments autour d’une cour : passage entre les bâtiments.",
+        "image-094": "Chantier — Bâtiments autour d’une cour : gros œuvre des ailes du bâtiment en L.",
+        "image-096": "Chantier — Bâtiments autour d’une cour : vue du chantier depuis la route.",
+        "image-028": "Maquette — Maison à façade grise : perspective de face du pavillon et de son porche.",
+        "image-071": "Maquette — Maison à façade grise : vue 2.",
+        "image-008": "Réalisation — Maison à façade grise : vue de face avec porche à gauche et fenêtre à droite.",
+        "image-007": "Réalisation — Maison à façade grise : façade et porche vus de côté.",
+        "image-009": "Réalisation — Maison à façade grise : façade et pignon vus depuis la droite.",
+        "image-033": "Réalisation — Immeuble aux balcons arrondis : vue d’ensemble de la façade aux balcons arrondis.",
+        "image-031": "Réalisation — Immeuble aux balcons arrondis : entrée, colonnes et balcons arrondis.",
+        "image-034": "Réalisation — Immeuble aux balcons arrondis : vue verticale de la façade et des trois niveaux de balcons.",
+        "image-005": "Réalisation — Installations solaires : vue aérienne des panneaux photovoltaïques en toiture.",
+        "image-043": "Réalisation — Installations solaires : alignement des panneaux solaires sur la toiture.",
+        "image-042": "Réalisation — Installations solaires : équipements électriques et modules de stockage.",
+        "image-002": "Réalisation — Aménagements intérieurs : salon et salle à manger avec éclairage mural.",
+        "image-004": "Réalisation — Aménagements intérieurs : cuisine aménagée avec rangements.",
+        "image-001": "Réalisation — Aménagements intérieurs : salle d’eau avec douche vitrée et parement clair.",
+        "image-016": "Réalisation — Aménagements intérieurs : salle d’eau avec vasque et parement clair.",
+        "image-021": "Maquette — Études d’aménagement intérieur : vue 1.",
+        "image-022": "Maquette — Études d’aménagement intérieur : vue 2.",
+        "image-025": "Maquette — Études d’aménagement intérieur : vue 3.",
+        "image-039": "Maquette — Immeuble aux façades bleues : vue 1.",
+        "image-054": "Maquette — Immeuble aux façades bleues : vue 2.",
+        "image-075": "Maquette — Immeuble aux façades bleues : vue 3.",
+        "image-053": "Maquette — Villa à entrée à colonnes : vue 1.",
+        "image-074": "Maquette — Villa à entrée à colonnes : vue 2.",
+        "image-058": "Maquette — Villa à entrée à colonnes : vue 3.",
+        "image-062": "Maquette — Immeuble à balcons végétalisés : vue 1.",
+        "image-061": "Maquette — Immeuble à balcons végétalisés : vue 2.",
+        "image-059": "Chantier — Maison à étage en chantier : vue 1.",
+        "image-051": "Chantier — Maison à étage en chantier : vue 2.",
+        "image-060": "Chantier — Maison à étage en chantier : vue 3.",
+        "image-003": "Maquette — Maisons contemporaines : vue 1.",
+        "image-011": "Maquette — Maisons contemporaines : vue 2.",
+        "image-091": "Maquette — Maisons contemporaines : vue 3.",
+        "image-014": "Maquette — Villa avec terrasse : vue 1.",
+        "image-012": "Maquette — Villa avec terrasse : vue 2.",
+        "image-013": "Maquette — Villa avec terrasse : vue 3.",
+        "image-018": "Maquette — Immeuble à balcons et garages : vue 1.",
+        "image-017": "Maquette — Immeuble à balcons et garages : vue 2.",
+        "image-026": "Maquette — Immeuble à balcons et garages : vue 3.",
+        "image-020": "Maquette — Maison à étages et toit-terrasse : vue 1.",
+        "image-019": "Maquette — Maison à étages et toit-terrasse : vue 2.",
+        "image-023": "Maquette — Maison à étages et toit-terrasse : vue 3.",
+        "image-024": "Maquette — Bâtiment avec cour aménagée : vue 1.",
+        "image-035": "Réalisation — Bâtiment avec cour aménagée : vue 2.",
+        "image-036": "Réalisation — Bâtiment avec cour aménagée : vue 3.",
+        "image-045": "Maquette — Immeuble à façade géométrique : vue 1.",
+        "image-027": "Maquette — Immeuble à façade géométrique : vue 2.",
+        "image-029": "Maquette — Ensemble de pavillons : vue 1.",
+        "image-030": "Maquette — Ensemble de pavillons : vue 2.",
+        "image-037": "Maquette — Maisons à porche couvert : vue 1.",
+        "image-038": "Maquette — Maisons à porche couvert : vue 2.",
+        "image-044": "Maquette — Maisons à porche couvert : vue 3.",
+        "image-088": "Maquette — Maisons à porche couvert : vue 4.",
+        "image-041": "Chantier — Maison à double porche : vue 1.",
+        "image-048": "Chantier — Maison à double porche : vue 2.",
+        "image-040": "Réalisation — Terrasses et espaces couverts : vue 1.",
+        "image-076": "Réalisation — Terrasses et espaces couverts : vue 2.",
+        "image-067": "Maquette — Maison urbaine à étages : vue 1.",
+        "image-072": "Maquette — Maison avec escalier extérieur : vue 1.",
+        "image-092": "Maquette — Bâtiment aux façades ajourées : vue 1.",
+        "image-095": "Maquette — Bâtiment aux façades ajourées : vue 2.",
+        "image-006": "Maquette — Étude d’implantation : vue 1.",
+        "image-069": "Chantier — Sur les chantiers : vue 1.",
+        "image-068": "Chantier — Sur les chantiers : vue 2.",
+        "image-070": "Chantier — Sur les chantiers : vue 3.",
+        "image-078": "Chantier — Sur les chantiers : vue 4.",
+        "image-081": "Chantier — Sur les chantiers : vue 5.",
+        "image-084": "Chantier — Sur les chantiers : vue 6.",
+        "image-052": "Chantier — Sur les chantiers : vue 7."
+      }
+    },
+    // END portfolio gallery texts
     referenceUi: {
       "topbar": "Construction & génie civil · Guinée",
       "brandSubtitle": "Construction & génie civil",
@@ -1018,6 +1239,227 @@ export const translations = {
     },
   },
   en: {
+    // BEGIN portfolio gallery texts
+    gallery: {
+      "eyebrow": "Our projects in pictures",
+      "title": "Explore our galleries.",
+      "lead": "Buildings, houses, interiors and technical installations: browse the images by category.",
+      "projectTitle": "The project in pictures.",
+      "comparisonEyebrow": "From design to the site",
+      "comparisonTitle": "Design and construction.",
+      "comparisonLead": "The architectural vision, then its implementation: two views of the same project.",
+      "inProgress": "Work in progress",
+      "categories": {
+        "all": "All",
+        "batiments": "Buildings",
+        "maisons": "Houses",
+        "interieurs": "Interiors",
+        "energie": "Energy",
+        "chantiers": "Construction sites"
+      },
+      "kinds": {
+        "maquette": "Design",
+        "realisation": "Built project",
+        "chantier": "Construction site"
+      },
+      "seeAll": "All galleries",
+      "viewGallery": "View gallery",
+      "filterLabel": "Choose a category",
+      "gallery": "gallery",
+      "galleries": "galleries",
+      "image": "image",
+      "imagesLabel": "images",
+      "enlarge": "Enlarge image",
+      "close": "Close gallery",
+      "previous": "Previous image",
+      "next": "Next image",
+      "chooseImage": "Choose an image in the gallery",
+      "projects": {
+        "ensemble-cour": {
+          "title": "Buildings around a courtyard",
+          "description": "From the first visualisations to the built façades: an L-shaped complex arranged around a courtyard, with its entrances and walkways."
+        },
+        "maison-facade-grise": {
+          "title": "Grey-fronted house",
+          "description": "The visualisation and photographs show the porch, openings and volumes of this single-storey house."
+        },
+        "immeuble-balcons-arrondis": {
+          "title": "Building with curved balconies",
+          "description": "Additional views of this building’s façade, columns and curved balconies."
+        },
+        "installations-solaires": {
+          "title": "Solar installations",
+          "description": "Rooftop photovoltaic panels and electrical equipment: a selection of installation photographs."
+        },
+        "amenagements-interieurs": {
+          "title": "Interior finishes",
+          "description": "Living room, kitchen and bathroom: furnished spaces and finishing details."
+        },
+        "etudes-interieures": {
+          "title": "Interior design studies",
+          "description": "Living-space visualisations exploring layouts, materials and light."
+        },
+        "immeuble-facades-bleues": {
+          "title": "Building with blue façades",
+          "description": "Several perspectives of a multi-storey complex with white and blue façades and a central glazed volume."
+        },
+        "villa-colonnes": {
+          "title": "Villa with a columned entrance",
+          "description": "Façade and aerial views of a villa with a columned porch and a multi-pitched roof."
+        },
+        "immeuble-vegetalise": {
+          "title": "Building with planted balconies",
+          "description": "Two perspectives of a corner building with curved balconies and planters integrated into the façades."
+        },
+        "maison-chantier": {
+          "title": "Two-storey house under construction",
+          "description": "Views of the façade and roof during construction, from ground level and from above."
+        },
+        "maisons-contemporaines": {
+          "title": "Contemporary houses",
+          "description": "A selection of architectural visualisations exploring single-storey volumes, porches and façade finishes."
+        },
+        "villa-terrasse": {
+          "title": "Villa with a terrace",
+          "description": "Three views of a single-storey villa, its wide entrance and covered terrace."
+        },
+        "immeuble-balcons-garages": {
+          "title": "Building with balconies and garages",
+          "description": "A façade defined by balconies, windows and ground-floor entrances."
+        },
+        "maison-toit-terrasse": {
+          "title": "Multi-storey house with a roof terrace",
+          "description": "Front and side views of a house with balconies, a roof terrace and an enclosed yard."
+        },
+        "batiment-cour": {
+          "title": "Building with a landscaped yard",
+          "description": "Views of the building and its layout, including parking, entrances and outdoor spaces."
+        },
+        "facade-geometrique": {
+          "title": "Building with a geometric façade",
+          "description": "A geometric façade study, with views of the building’s volumes and entrances."
+        },
+        "ensemble-pavillons": {
+          "title": "Pavilion complex",
+          "description": "Single-storey volumes arranged around an outdoor space, with façade cladding and covered entrances."
+        },
+        "maisons-porche": {
+          "title": "Houses with covered porches",
+          "description": "Roof and façade variations around a covered porch, shown in perspective and aerial views."
+        },
+        "maison-double-porche": {
+          "title": "House with a double porch",
+          "description": "Two views of a house and its two-bay porch during exterior finishing work."
+        },
+        "espaces-couverts": {
+          "title": "Terraces and covered spaces",
+          "description": "Views of terraces and covered passages, showing floors, openings and finishes."
+        },
+        "maison-urbaine": {
+          "title": "Multi-storey urban house",
+          "description": "A visualisation of a compact multi-storey house with recessed volumes and framed façade elements."
+        },
+        "maison-escalier-exterieur": {
+          "title": "House with an outdoor staircase",
+          "description": "An architectural proposal combining a tall central volume, a covered terrace and an outdoor staircase."
+        },
+        "facades-ajourees": {
+          "title": "Building with perforated façades",
+          "description": "Two perspectives showing perforated façades, entrances and the arrangement of roofs."
+        },
+        "implantation-parcelle": {
+          "title": "Site layout study",
+          "description": "An overview of a site layout, circulation routes and parking areas."
+        },
+        "etapes-chantier": {
+          "title": "On construction sites",
+          "description": "Foundations, columns, structural work and finishes: a selection of different construction stages."
+        }
+      },
+      "images": {
+        "image-049": "Visualisation — Buildings around a courtyard: overall view of the L-shaped building from the road.",
+        "image-050": "Visualisation — Buildings around a courtyard: side perspective and outdoor staircase.",
+        "image-055": "Visualisation — Buildings around a courtyard: long façade and rows of windows.",
+        "image-063": "Visualisation — Buildings around a courtyard: view of the inner courtyard and walkways.",
+        "image-065": "Visualisation — Buildings around a courtyard: covered passage and façade from the courtyard.",
+        "image-089": "Built work — Buildings around a courtyard: overall view of the complex from the road.",
+        "image-090": "Built work — Buildings around a courtyard: inner courtyard and covered galleries.",
+        "image-087": "Built work — Buildings around a courtyard: façade and paved walkway.",
+        "image-077": "Built work — Buildings around a courtyard: orange and cream façade beside the road.",
+        "image-080": "Built work — Buildings around a courtyard: passage between the buildings.",
+        "image-094": "Construction — Buildings around a courtyard: structural work on the wings of the L-shaped building.",
+        "image-096": "Construction — Buildings around a courtyard: view of the construction site from the road.",
+        "image-028": "Visualisation — Grey-fronted house: front perspective of the house and its porch.",
+        "image-071": "Visualisation — Grey-fronted house: view 2.",
+        "image-008": "Built work — Grey-fronted house: front view with a porch on the left and a window on the right.",
+        "image-007": "Built work — Grey-fronted house: side view of the façade and porch.",
+        "image-009": "Built work — Grey-fronted house: façade and gable viewed from the right.",
+        "image-033": "Built work — Building with curved balconies: overall view of the façade with curved balconies.",
+        "image-031": "Built work — Building with curved balconies: entrance, columns and curved balconies.",
+        "image-034": "Built work — Building with curved balconies: portrait view of the façade and three balcony levels.",
+        "image-005": "Built work — Solar installations: aerial view of rooftop photovoltaic panels.",
+        "image-043": "Built work — Solar installations: solar panels arranged on the roof.",
+        "image-042": "Built work — Solar installations: electrical equipment and storage modules.",
+        "image-002": "Built work — Interior finishes: living and dining area with wall lighting.",
+        "image-004": "Built work — Interior finishes: fitted kitchen with storage.",
+        "image-001": "Built work — Interior finishes: bathroom with a glass shower and light wall finishes.",
+        "image-016": "Built work — Interior finishes: bathroom with a basin and light wall finishes.",
+        "image-021": "Visualisation — Interior design studies: view 1.",
+        "image-022": "Visualisation — Interior design studies: view 2.",
+        "image-025": "Visualisation — Interior design studies: view 3.",
+        "image-039": "Visualisation — Building with blue façades: view 1.",
+        "image-054": "Visualisation — Building with blue façades: view 2.",
+        "image-075": "Visualisation — Building with blue façades: view 3.",
+        "image-053": "Visualisation — Villa with a columned entrance: view 1.",
+        "image-074": "Visualisation — Villa with a columned entrance: view 2.",
+        "image-058": "Visualisation — Villa with a columned entrance: view 3.",
+        "image-062": "Visualisation — Building with planted balconies: view 1.",
+        "image-061": "Visualisation — Building with planted balconies: view 2.",
+        "image-059": "Construction — Two-storey house under construction: view 1.",
+        "image-051": "Construction — Two-storey house under construction: view 2.",
+        "image-060": "Construction — Two-storey house under construction: view 3.",
+        "image-003": "Visualisation — Contemporary houses: view 1.",
+        "image-011": "Visualisation — Contemporary houses: view 2.",
+        "image-091": "Visualisation — Contemporary houses: view 3.",
+        "image-014": "Visualisation — Villa with a terrace: view 1.",
+        "image-012": "Visualisation — Villa with a terrace: view 2.",
+        "image-013": "Visualisation — Villa with a terrace: view 3.",
+        "image-018": "Visualisation — Building with balconies and garages: view 1.",
+        "image-017": "Visualisation — Building with balconies and garages: view 2.",
+        "image-026": "Visualisation — Building with balconies and garages: view 3.",
+        "image-020": "Visualisation — Multi-storey house with a roof terrace: view 1.",
+        "image-019": "Visualisation — Multi-storey house with a roof terrace: view 2.",
+        "image-023": "Visualisation — Multi-storey house with a roof terrace: view 3.",
+        "image-024": "Visualisation — Building with a landscaped yard: view 1.",
+        "image-035": "Built work — Building with a landscaped yard: view 2.",
+        "image-036": "Built work — Building with a landscaped yard: view 3.",
+        "image-045": "Visualisation — Building with a geometric façade: view 1.",
+        "image-027": "Visualisation — Building with a geometric façade: view 2.",
+        "image-029": "Visualisation — Pavilion complex: view 1.",
+        "image-030": "Visualisation — Pavilion complex: view 2.",
+        "image-037": "Visualisation — Houses with covered porches: view 1.",
+        "image-038": "Visualisation — Houses with covered porches: view 2.",
+        "image-044": "Visualisation — Houses with covered porches: view 3.",
+        "image-088": "Visualisation — Houses with covered porches: view 4.",
+        "image-041": "Construction — House with a double porch: view 1.",
+        "image-048": "Construction — House with a double porch: view 2.",
+        "image-040": "Built work — Terraces and covered spaces: view 1.",
+        "image-076": "Built work — Terraces and covered spaces: view 2.",
+        "image-067": "Visualisation — Multi-storey urban house: view 1.",
+        "image-072": "Visualisation — House with an outdoor staircase: view 1.",
+        "image-092": "Visualisation — Building with perforated façades: view 1.",
+        "image-095": "Visualisation — Building with perforated façades: view 2.",
+        "image-006": "Visualisation — Site layout study: view 1.",
+        "image-069": "Construction — On construction sites: view 1.",
+        "image-068": "Construction — On construction sites: view 2.",
+        "image-070": "Construction — On construction sites: view 3.",
+        "image-078": "Construction — On construction sites: view 4.",
+        "image-081": "Construction — On construction sites: view 5.",
+        "image-084": "Construction — On construction sites: view 6.",
+        "image-052": "Construction — On construction sites: view 7."
+      }
+    },
+    // END portfolio gallery texts
     referenceUi: {
       "topbar": "Construction & civil engineering · Guinea",
       "brandSubtitle": "Construction & civil engineering",
