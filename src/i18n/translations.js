@@ -702,7 +702,7 @@ export const translations = {
           },
           {
             "title": "Dialogue et suivi",
-            "imageAlt": "Deux professionnels casqués échangent sur un chantier, avec des documents de suivi.",
+            "imageAlt": "Trois professionnelles échangent autour de documents et d’un ordinateur portable.",
             "text": "Favoriser un suivi transparent avec le client, de l’étude à la livraison."
           }
         ]
@@ -1158,8 +1158,8 @@ export const translations = {
             "Campements et bases-vie pour les projets miniers."
           ],
           "contact": "Préparer votre projet industriel",
-          "imageAlt": "Technicien ganté au travail sur une installation industrielle avec tuyauteries et équipements mécaniques.",
-          "caption": "Intervention sur une installation industrielle.",
+          "imageAlt": "Technicien équipé d’un casque, de lunettes et de gants intervenant sur un boîtier et des fils électriques au mur.",
+          "caption": "Intervention sur une installation technique.",
           "title": "Solutions multitechniques et industrie"
         },
         "p4": {
@@ -1945,7 +1945,7 @@ export const translations = {
           },
           {
             "title": "Communication & follow-up",
-            "imageAlt": "Two professionals wearing hard hats discussing work on a construction site, with project documents.",
+            "imageAlt": "Three professionals discussing documents with a laptop in front of them.",
             "text": "Encourage transparent communication with the client, from initial studies to delivery."
           }
         ]
@@ -2401,8 +2401,8 @@ export const translations = {
             "Camps and site facilities for mining projects."
           ],
           "contact": "Plan your industrial project",
-          "imageAlt": "A technician wearing gloves working on an industrial installation with pipes and mechanical equipment.",
-          "caption": "Work on an industrial installation.",
+          "imageAlt": "A technician wearing a hard hat, safety glasses and gloves working on a wall-mounted electrical box and wiring.",
+          "caption": "Work on a technical installation.",
           "title": "Technical solutions and industry"
         },
         "p4": {

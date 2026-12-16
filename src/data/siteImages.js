@@ -25,7 +25,7 @@ export const siteImages = {
   cta: portfolioImage('image-076'),
   quality: illustration('controle-chantier', 5990, 3999),
   environment: illustration('environnement-vegetation', 5472, 3648),
-  followup: illustration('dialogue-projet', 7927, 5285),
-  industry: illustration('industrie-maintenance', 3000, 2000),
+  followup: illustration('dialogue-suivi-iwaria', 5568, 3712),
+  industry: illustration('technicien-installation-nigeria', 4000, 2670),
   industryHero: illustration('structures-metalliques', 6240, 4160, 1600),
 };
