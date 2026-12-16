@@ -697,12 +697,12 @@ export const translations = {
           },
           {
             "title": "Respect de l’environnement",
-            "imageAlt": "Mains gantées plantant un jeune plant dans la terre.",
+            "imageAlt": "Des grues surplombent des bâtiments en construction derrière une étendue de palmiers.",
             "text": "Prendre en compte l’environnement du chantier et le respect des riverains."
           },
           {
             "title": "Dialogue et suivi",
-            "imageAlt": "Trois professionnelles échangent autour de documents et d’un ordinateur portable.",
+            "imageAlt": "Trois hommes portant des casques de chantier échangent autour d’un ordinateur portable.",
             "text": "Favoriser un suivi transparent avec le client, de l’étude à la livraison."
           }
         ]
@@ -1940,12 +1940,12 @@ export const translations = {
           },
           {
             "title": "Respect for the environment",
-            "imageAlt": "Gloved hands planting a young seedling in soil.",
+            "imageAlt": "Cranes tower over buildings under construction beyond a grove of palm trees.",
             "text": "Consider the environment around each site and the people who live nearby."
           },
           {
             "title": "Communication & follow-up",
-            "imageAlt": "Three professionals discussing documents with a laptop in front of them.",
+            "imageAlt": "Three men wearing hard hats gather around a laptop to discuss their work.",
             "text": "Encourage transparent communication with the client, from initial studies to delivery."
           }
         ]
